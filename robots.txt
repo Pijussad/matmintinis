@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pijussad.github.io/matmintinis/sitemap.xml
+Sitemap: https://matmintinis.mstewarts3.fun/sitemap.xml

@@ -2,7 +2,7 @@
 
 Atkurta originali **Miksike / Lefo** mintino skaičiavimo žaidimo **Pranglimine** (Lietuvoje – **Matmintinis**) programinė įranga, veikianti interneto naršyklėje.
 
-Žaisti: **https://pijussad.github.io/matmintinis/**
+Žaisti: **https://matmintinis.mstewarts3.fun/**
 
 ## Žaidimo režimai
 - Sudėtis, Atimtis, Sudėtis ir atimtis
